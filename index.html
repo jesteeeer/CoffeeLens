@@ -13,25 +13,25 @@
 <body>
     <nav class="navbar navbar-expand-md custom-navbar">
         <div class="container">
-            <ul class="navbar-nav d-flex flex-row gap-5">
-                <li class="nav-item"><a class="nav-link fg-black fw-bold fs-md" href="#">features</a></li>
+            <ul class="navbar-nav d-flex flex-row gap-5 px-4">
+                <li class="nav-item"><a class="nav-link fg-black fw-bold fs-md" href="#features">features</a></li>
                 <li class="nav-item"><a class="nav-link fg-black fw-bold fs-md" href="#">how it works</a></li>
             </ul>
             <button type="button" class="btn rounded-pill btn-outline-light fw-bold fs-md">get the app</button>
         </div>
     </nav>
 
-    <div class="home mt-5 ">
+    <div class="home mb-5 mt-5">
         <div class="container-fluid d-flex align-items-center justify-content-center">
             <div class="row align-items-center justify-content-center">
                 <div class="col">
-                    <h1 class="fw-bold fs-6xl coffee-lens">coffee</h1>
+                    <h1 class="fw-bold fs-6xl text-header">coffee</h1>
                 </div>
                 <div class="col-auto">
                     <img src="asset/web_images/phone-icon.png" class="img-fluid phone-image" width="300">
                 </div>
                 <div class="col">
-                    <h1 class="fw-bold fs-6xl coffee-lens">lens</h1>
+                    <h1 class="fw-bold fs-6xl text-header">lens</h1>
                 </div>
             </div>
         </div>
@@ -39,14 +39,65 @@
 
     <div class="features-section mt-5" id="features">
         <div class="container">
-            <h1>features</h1>
-            <div class="row">
-                <div class="col">
+            <h1 class="fw-bold fs-4xl text-header text-start">features</h1>
+            <div class="feature-carousel">
+                <div class="feature-track" id="featureTrack">
+                    <article class="feature-card">
+                        <img src="asset/web_images/phone-icon.png" alt="">
+                        <h3>Choose an Image</h3>
+                        <p>Take a photo of coffee beans or choose an image from your gallery.</p>
+                    </article>
 
+                    <article class="feature-card">
+                        <img src="asset/web_images/phone-icon.png" alt="">
+                        <h3>Identify the Roast</h3>
+                        <p>Tap the identify button to analyze the coffee bean image.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <img src="asset/web_images/phone-icon.png" alt="">
+                        <h3>View Your Result</h3>
+                        <p>See the predicted roast level and confidence score.</p>
+                    </article>
+                </div>
+
+                <div class="carousel-controls">
+                    <button type="button" id="previousFeature" aria-label="Previous feature">
+                        <
+                    </button>
+                    <button type="button" id="nextFeature" aria-label="Next feature">
+                        >
+                    </button>
                 </div>
             </div>
         </div>
     </div>
+
+    <script>
+        const featureTrack = document.getElementById("featureTrack");
+        const featureCards = featureTrack.querySelectorAll(".feature-card");
+
+        function slideFeature(direction) {
+            const cardWidth = featureCards[0].getBoundingClientRect().width;
+            const gap = parseFloat(getComputedStyle(featureTrack).gap) || 0;
+            const currentIndex = Math.round(featureTrack.scrollLeft / (cardWidth + gap));
+            const nextIndex =
+                (currentIndex + direction + featureCards.length) % featureCards.length;
+
+            featureTrack.scrollTo({
+                left: nextIndex * (cardWidth + gap),
+                behavior: "smooth"
+            });
+        }
+
+        document.getElementById("previousFeature").addEventListener("click", () => {
+            slideFeature(-1);
+        });
+
+        document.getElementById("nextFeature").addEventListener("click", () => {
+            slideFeature(1);
+        });
+    </script>
 </body>
 
 </html>
