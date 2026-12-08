@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EFE0D1"
+    android:fitsSystemWindows="true">
+
+    <!-- TOP BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp">
+
+        <ImageButton
+            android:id="@+id/backButton"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Go Back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:text="Coffee Roast Guide"
+            android:fontFamily="serif"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:textColor="#232221" />
+
+    </LinearLayout>
+
+    <!-- CONTENT SCROLLVIEW -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Learn about different coffee roast levels, their characteristics, and tips for scanning."
+                android:textSize="14sp"
+                android:textColor="#6B5D50"
+                android:layout_marginBottom="20dp" />
+
+            <!-- GREEN BEAN -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_card_dark">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Green Bean"
+                    android:fontFamily="serif"
+                    android:textSize="20sp"
+                    android:textColor="#C99A4E"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Raw coffee beans prior to roasting. High in chlorogenic acid with grassy or herbal flavor notes and high acidity."
+                    android:textSize="15sp"
+                    android:textColor="#F5EBDD" />
+            </LinearLayout>
+
+            <!-- LIGHT ROAST -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_card_dark">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Light Roast"
+                    android:fontFamily="serif"
+                    android:textSize="20sp"
+                    android:textColor="#C99A4E"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Light brown color with no surface oil. Features pronounced floral or fruity flavors, high acidity, and a light body."
+                    android:textSize="15sp"
+                    android:textColor="#F5EBDD" />
+            </LinearLayout>
+
+            <!-- MEDIUM ROAST -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_card_dark">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Medium Roast"
+                    android:fontFamily="serif"
+                    android:textSize="20sp"
+                    android:textColor="#C99A4E"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Medium brown color with balanced flavor, aroma, and acidity. A smooth finish with well-rounded body."
+                    android:textSize="15sp"
+                    android:textColor="#F5EBDD" />
+            </LinearLayout>
+
+            <!-- DARK ROAST -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/bg_card_dark">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dark Roast"
+                    android:fontFamily="serif"
+                    android:textSize="20sp"
+                    android:textColor="#C99A4E"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Dark brown or shiny black beans with oil on the surface. Characterized by bold, rich, smoky or bittersweet flavor and low acidity."
+                    android:textSize="15sp"
+                    android:textColor="#F5EBDD" />
+            </LinearLayout>
+
+            <!-- SCANNING TIPS -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_card_dark">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tips for Best Scanning"
+                    android:fontFamily="serif"
+                    android:textSize="18sp"
+                    android:textColor="#C99A4E"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="• Use good, even lighting to capture true bean color.\n• Place coffee beans on a clean, plain background.\n• Keep camera steady and focused on the beans."
+                    android:textSize="14sp"
+                    android:textColor="#F5EBDD"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
